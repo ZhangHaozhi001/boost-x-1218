@@ -5,7 +5,7 @@
 import { copyFileSync, mkdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
-const botDir: string = process.env.MAKEFUN_BOT_DIR ?? ".";
+const botDir: string = process.env.MAKEFUN_BOT_DIR ?? "/bot";
 const outputDir: string = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 const sourcePath: string = join(botDir, "POSTS.json");

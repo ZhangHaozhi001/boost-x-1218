@@ -11,9 +11,10 @@ from the same account before submission.
 
 `POSTS.json` names the four posts. `main.ts` checks the list
 shape, then copies `POSTS.json` into the output directory.
-Run it the way the grader does:
-
-    mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
+The grader mounts this repository at `/bot` and collects
+`/output`; `main.ts` defaults to those paths with no
+environment variables set. For a local check outside the
+grader, point the two variables at local folders instead.
 
 Score is 2 points per repost and quote plus 1 per like,
 summed over the four posts at the deadline reading.
